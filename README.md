@@ -1,59 +1,28 @@
-# TAREA 5 – PROYECTO EN GITHUB
+TAREA 5 – PROYECTO EN GITHUB
 
-# Universidad Nacional Abierta y a Distancia – UNAD
+Universidad Nacional Abierta ya Distancia – UNAD
+
+Curso: Lenguajes Interpretados
+
 Grupo: 202037696_32
 
-# Integrantes
+Integrantes:
+Juan Pablo Osso Saavedra y Klisman Jarney Parada Parada
 
-Juan Pablo Osso Saavedra.
-Klisman Jarney Parada Parada.
+Descripción del proyecto
 
-# Descripción del proyecto
+Este repositorio reúne los trabajos de programación desarrollados durante el curso Lenguajes Interpretados. El proyecto integra seis ejercicios realizados en Python, relacionados con la supervisión, consulta y procesamiento de información utilizada en diferentes escenarios de automatización industrial.
 
-El proyecto consiste en la integración de seis soluciones de software desarrolladas en Python, orientadas a la supervisión y simulación de diferentes variables y procesos industriales.
+Los desarrollos están organizados en archivos y módulos independientes, de acuerdo con la función que cumple cada uno. Se incluyen ejercicios para simular el control de presión en una red de gas natural, consultar registros asociados a un caudalímetro mediante Modbus, procesar lecturas de temperatura de un sensor RTD PT100, simular el funcionamiento de un autoclave, consultar registros de un sensor BME680 y buscar valores de corriente que superan determinados límites.
 
-El propósito es reunir los desarrollos realizados durante las actividades del curso en una aplicación modular, utilizando un programa principal (`main.py`) que permite acceder a las diferentes funcionalidades mediante un menú de selección.
+Para facilitar el uso de estos desarrollos, se creó el archivo principal main.py, que presenta un menú desde el cual se puede seleccionar y ejecutar cada una de las funcionalidades. De esta manera, los ejercicios que inicialmente se encontraban separados quedaron reunidos en una misma aplicación.
 
-# Escenarios integrados
+Durante el desarrollo también se realizaron pruebas de funcionamiento en Google Colab y se compararon tiempos de ejecución en los ejercicios de optimización. En el procesamiento de temperaturas se obtuvo una reducción aproximada del 99,96 % del tiempo de ejecución, mientras que en la búsqueda de valores críticos de corriente se obtuvo una reducción aproximada del 84,26 %, de acuerdo con las mediciones realizadas.
 
-1. Control de presión: simulación del monitoreo de una red de gas natural mediante el transductor XMLP010BC71F.
-2. Consulta de registros Modbus: procesamiento de información asociada al caudalímetro TUF-2000M.
-3. Optimización térmica: procesamiento de lecturas de temperatura de un sensor RTD PT100.
-4. Control de temperatura: simulación de la lógica de funcionamiento de un autoclave.
-5. Registros BME680: consulta de información almacenada en un diccionario de registros del sensor.
-6. Búsqueda de corriente crítica: identificación de valores de corriente que superan los límites establecidos y generación de alertas.
+Además, se revisó la presentación y organización del código mediante Pycodestyle, tomando como referencia las recomendaciones del estándar PEP 8. La revisión de los siete archivos Python no reportó errores de estilo.
 
-# Tecnologías y herramientas
+GitHub se utilizó como espacio de almacenamiento e integración del proyecto, permitiendo organizar los archivos y consultar el historial de cambios registrados mediante commits. Así, el repositorio reúne los diferentes ejercicios del grupo y permite acceder de manera centralizada al programa principal y sus funcionalidades.
 
-Python 3.
-Git y GitHub.
-Google Colab.
-Pycodestyle.
-Estándar PEP 8.
-Biblioteca timeit para mediciones de rendimiento.
+Ejecución del proyecto
 
-# Resultados de optimización
-
-En el procesamiento térmico se evaluaron 10.000 lecturas, comparando una implementación original de complejidad O(N²) con una versión optimizada de complejidad O(N), basada en sumas acumuladas.
-
-Se obtuvo una reducción aproximada del 99,96 % en el tiempo de ejecución, demostrando la importancia de utilizar algoritmos eficientes para el procesamiento de datos.
-
-En la búsqueda de valores críticos de corriente también se obtuvo una mejora en el tiempo de ejecución, de acuerdo con las mediciones realizadas durante las actividades individuales.
-
-# Estructura del repositorio
-
-El proyecto contiene los archivos correspondientes a los diferentes escenarios, organizados mediante carpetas y módulos independientes. El archivo `main.py` centraliza el acceso a las funcionalidades integradas.
-
-# Ejecución del proyecto
-
-Para ejecutar la aplicación se debe abrir el archivo `main.py` en un entorno compatible con Python 3 y ejecutar el programa. Posteriormente, se presenta un menú que permite seleccionar el escenario que se desea consultar.
-
-# Control de calidad
-
-Se utilizó Pycodestyle para verificar el cumplimiento de las recomendaciones del estándar PEP 8 en los archivos Python del proyecto. La revisión realizada no reportó errores de estilo en los archivos evaluados.
-
-# Control de versiones
-
-GitHub se utilizó para almacenar el proyecto, organizar los archivos y registrar los cambios mediante commits, permitiendo realizar seguimiento a las contribuciones de los integrantes.
-
-
+Para utilizar el programa se debe abrir el archivo main.pyen un entorno compatible con Python 3 y ejecutarlo. Al iniciar, se muestra un menú con las opciones disponibles para seleccionar el ejercicio que se desea consultar.
