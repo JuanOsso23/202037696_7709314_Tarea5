@@ -7,7 +7,7 @@ Curso: Lenguajes Interpretados
 Grupo: 202037696_32
 
 Integrantes:
-Juan Pablo Osso Saavedra y Klisman Jarney Parada Parada
+Juan Pablo Osso Saavedra , Klisman Jarney Parada Parada y Janier Eduardo Vesga Sierra
 
 Descripción del proyecto
 
