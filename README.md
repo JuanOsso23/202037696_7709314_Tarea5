@@ -1,12 +1,12 @@
-# TAREA 5 – PROYECTO EN GITHUB
+ TAREA 5 – PROYECTO EN GITHUB
 
-# Universidad Nacional Abierta y a Distancia – UNAD
+ Universidad Nacional Abierta y a Distancia – UNAD
 
 Curso: Lenguajes Interpretados
 
 Grupo: 202037696_32
 
-# Integrantes:
+ Integrantes:
 
 Juan Pablo Osso Saavedra
 
@@ -15,7 +15,7 @@ Klisman Jarney Parada Parada
 Janier Eduardo Vesga Sierra
 
 
-# Descripción del proyecto
+ Descripción del proyecto
 
 Este repositorio reúne los trabajos de programación desarrollados durante el curso Lenguajes Interpretados. El proyecto integra nueve módulos realizados en Python, relacionados con la supervisión, consulta y procesamiento de información en diferentes escenarios de automatización industrial.
 
@@ -26,6 +26,6 @@ Durante el desarrollo se realizaron pruebas de funcionamiento en Google Colab y 
 También se revisó la organización y presentación del código mediante Pycodestyle, tomando como referencia las recomendaciones del estándar PEP 8. Esta revisión permitió comprobar aspectos como la indentación, los nombres de variables y funciones y la longitud de las líneas.
 GitHub se utilizó como espacio de almacenamiento e integración del proyecto, permitiendo organizar los archivos, registrar los cambios mediante commits y consultar los aportes realizados por los integrantes. Así, el repositorio centraliza los nueve módulos y el programa principal.
 
-# Ejecución del proyecto
+ Ejecución del proyecto
 
 Para utilizar el programa se debe abrir el archivo main.py en un entorno compatible con Python 3 y ejecutarlo. Al iniciar, se muestra un menú con las nueve opciones disponibles, desde el cual se puede seleccionar el módulo que se desea consultar. La última opción permite salir del programa.
